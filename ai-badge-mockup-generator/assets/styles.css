@@ -1,0 +1,240 @@
+.aibmg-wrap {
+  background: #f8fafc;
+}
+
+.aibmg-card {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.aibmg-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.aibmg-choice:hover {
+  border-color: #64748b;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.aibmg-choice input {
+  accent-color: #0f172a;
+}
+
+.aibmg-loader-panel {
+  min-height: 220px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+}
+
+.aibmg-spinner {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 4px solid #cbd5e1;
+  border-top-color: #0f172a;
+  animation: aibmg-spin 0.8s linear infinite;
+}
+
+@keyframes aibmg-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.aibmg-image-panel {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08);
+}
+
+.aibmg-image {
+  width: 100%;
+  display: block;
+}
+
+.aibmg-tab {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 10px 18px;
+  transition: all 0.2s ease;
+}
+
+.aibmg-tab:hover {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+
+.aibmg-tab.is-active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.aibmg-action-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 10px 16px;
+  transition: all 0.2s ease;
+}
+
+.aibmg-action-btn:hover {
+  border-color: #64748b;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.fade-in {
+  animation: aibmg-fade-in 0.35s ease forwards;
+}
+
+@keyframes aibmg-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.aibmg-wrap {
+  background: #f8fafc;
+}
+
+.aibmg-card {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.aibmg-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.aibmg-choice:hover {
+  border-color: #64748b;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.aibmg-choice input {
+  accent-color: #0f172a;
+}
+
+.aibmg-loader-panel {
+  min-height: 220px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+}
+
+.aibmg-spinner {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 4px solid #cbd5e1;
+  border-top-color: #0f172a;
+  animation: aibmg-spin 0.8s linear infinite;
+}
+
+@keyframes aibmg-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.aibmg-image-panel {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08);
+}
+
+.aibmg-image {
+  width: 100%;
+  display: block;
+}
+
+.aibmg-tab {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 10px 18px;
+  transition: all 0.2s ease;
+}
+
+.aibmg-tab:hover {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+
+.aibmg-tab.is-active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.aibmg-action-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 10px 16px;
+  transition: all 0.2s ease;
+}
+
+.aibmg-action-btn:hover {
+  border-color: #64748b;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.fade-in {
+  animation: aibmg-fade-in 0.35s ease forwards;
+}
+
+@keyframes aibmg-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
